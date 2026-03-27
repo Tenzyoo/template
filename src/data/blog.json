@@ -1,0 +1,32 @@
+{
+  "posts": [
+    {
+      "id": "post-1",
+      "title": "Blog Post Title",
+      "date": "2024-06-15",
+      "summary": "A brief summary of your blog post content.",
+      "tags": ["Tutorial", "Technology"],
+      "image": "/images/blog/post-1/cover.png",
+      "link": "",
+      "sections": [
+        {
+          "type": "heading",
+          "content": "Introduction"
+        },
+        {
+          "type": "text",
+          "content": "Introduction text here..."
+        },
+        {
+          "type": "heading",
+          "content": "Main Content"
+        },
+        {
+          "type": "image",
+          "src": "/images/blog/post-1/diagram.png",
+          "caption": "Diagram caption"
+        }
+      ]
+    }
+  ]
+}

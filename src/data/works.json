@@ -1,0 +1,20 @@
+{
+  "works": [
+    {
+      "id": "work-1",
+      "title": "Work Title",
+      "description": "Description of your work/project",
+      "image": "/images/gallery/work-1.jpg",
+      "link": "https://example.com",
+      "type": "website"
+    },
+    {
+      "id": "work-2",
+      "title": "Another Work",
+      "description": "Description",
+      "image": "/images/gallery/work-2.jpg",
+      "link": "https://github.com/username/repo",
+      "type": "project"
+    }
+  ]
+}

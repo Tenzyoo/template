@@ -1,0 +1,20 @@
+{
+  "skills": [
+    {
+      "category": "Programming",
+      "items": ["Python", "JavaScript", "React", "Node.js", "SQL"]
+    },
+    {
+      "category": "Design",
+      "items": ["Figma", "Sketch", "Adobe Creative Suite", "UI/UX Design"]
+    },
+    {
+      "category": "Tools & Frameworks",
+      "items": ["Git", "Docker", "AWS", "TensorFlow", "PyTorch"]
+    },
+    {
+      "category": "Languages",
+      "items": ["Chinese (Native)", "English (Fluent)"]
+    }
+  ]
+}

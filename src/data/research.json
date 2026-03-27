@@ -1,0 +1,36 @@
+{
+  "papers": [
+    {
+      "id": "paper-1",
+      "title": "Research Paper Title",
+      "listSubtitle": "Short description · Conference 2024 (CCF A) · First Author",
+      "subtitle": "Short description",
+      "authors": ["Your Name", "Co-author 1", "Co-author 2", "*Corresponding Author"],
+      "journal": "Conference/Journal Name",
+      "date": "2024",
+      "abstract": "Brief abstract of your research paper. Describe the problem, methodology, and key findings.",
+      "image": "/images/research/paper-1/cover.png",
+      "link": "https://arxiv.org/abs/xxxxx",
+      "tags": ["Tag1", "Tag2", "Tag3"],
+      "sections": [
+        {
+          "type": "heading",
+          "content": "Abstract"
+        },
+        {
+          "type": "text",
+          "content": "Full abstract text here..."
+        },
+        {
+          "type": "heading",
+          "content": "Methodology"
+        },
+        {
+          "type": "image",
+          "src": "/images/research/paper-1/method.png",
+          "caption": "Methodology diagram"
+        }
+      ]
+    }
+  ]
+}

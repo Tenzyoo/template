@@ -1,0 +1,55 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "Project Title",
+      "image": "/images/projects/project-1/cover.png",
+      "summary": "A brief description of your project. Explain what problem it solves and its main features.",
+      "team": "Team members: Name 1, Name 2, Name 3",
+      "tech": ["React", "Node.js", "MongoDB", "Python"],
+      "link": "https://github.com/username/project",
+      "period": "2024.01 - 2024.06",
+      "sections": [
+        {
+          "type": "heading",
+          "content": "Project Background"
+        },
+        {
+          "type": "image",
+          "src": "/images/projects/project-1/background.png",
+          "caption": "Project background illustration"
+        },
+        {
+          "type": "heading",
+          "content": "Technical Implementation"
+        },
+        {
+          "type": "image",
+          "src": "/images/projects/project-1/tech.png",
+          "caption": "Technical architecture"
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "name": "Another Project",
+      "image": "/images/projects/project-2/cover.png",
+      "summary": "Brief description of another project.",
+      "team": "Solo project",
+      "tech": ["Vue.js", "Firebase", "Tailwind CSS"],
+      "link": "",
+      "period": "2023.06 - 2023.12",
+      "sections": [
+        {
+          "type": "heading",
+          "content": "Demo"
+        },
+        {
+          "type": "image",
+          "src": "/images/projects/project-2/demo.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

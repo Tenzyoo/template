@@ -1,0 +1,12 @@
+{
+  "name": "Your Name",
+  "nameEn": "你的中文名",
+  "slogan": "Your personal slogan here | 你的个人标语",
+  "title": "Your Title / Position",
+  "avatar": "/images/avatar.jpg",
+  "email": "your.email@example.com",
+  "github": "https://github.com/yourusername",
+  "googleScholar": "https://scholar.google.com/citations?user=xxxxx",
+  "location": "City, Country",
+  "summary": "Write a brief introduction about yourself here. Describe your background, interests, and current focus.\n\n在这里写一段关于自己的简介，描述你的背景、兴趣和当前的研究/工作重点。"
+}

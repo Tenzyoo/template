@@ -1,0 +1,24 @@
+{
+  "internships": [
+    {
+      "id": "intern-1",
+      "company": "Company Name",
+      "companyEn": "Company Name (English)",
+      "position": "Position Title",
+      "department": "Department / Team",
+      "period": "2024.06 - Present",
+      "location": "City",
+      "description": "Describe your responsibilities and achievements here. 1) Highlight your main contributions; 2) Mention specific projects or initiatives; 3) Quantify your impact where possible."
+    },
+    {
+      "id": "intern-2",
+      "company": "Another Company",
+      "companyEn": "Another Company (English)",
+      "position": "Position Title",
+      "department": "Department / Team",
+      "period": "2023.06 - 2024.03",
+      "location": "City",
+      "description": "Describe your responsibilities and achievements here."
+    }
+  ]
+}

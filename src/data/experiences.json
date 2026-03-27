@@ -1,0 +1,19 @@
+{
+  "experiences": [
+    {
+      "id": "exp-1",
+      "title": "Project or Research Title",
+      "role": "Your Role",
+      "date": "2024.01 - 2024.12",
+      "paperId": "paper-1",
+      "projectId": "project-1"
+    },
+    {
+      "id": "exp-2",
+      "title": "Another Project Title",
+      "role": "",
+      "date": "2023.06 - 2024.01",
+      "paperId": "paper-2"
+    }
+  ]
+}

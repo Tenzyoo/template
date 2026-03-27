@@ -1,0 +1,16 @@
+{
+  "news": [
+    {
+      "id": "news-1",
+      "icon": "📌",
+      "content": "Paper accepted to Conference Name 2024",
+      "date": "2024.06"
+    },
+    {
+      "id": "news-2",
+      "icon": "📌",
+      "content": "Joined Company Name as Position",
+      "date": "2024.03"
+    }
+  ]
+}
